@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tato | Product Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+         <header>
+            <a href="index.html">Soy Tato.</a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="misproyectos.html" aria-current="page">Mis proyectos</a></li>
+                   <!--<li><a href="sobre-mi.html">Mi carrera</a></li>-->
+                    <li><a href="faq.html" >FAQ</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <a href="assets/docs/cv.pdf" download>Descargar CV</a>
+            </nav>
+    </header>
+     <main>
+        <nav >
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li aria-current="page">Contacto</li>
+            </ul>
+        </nav>
+
+        <!-- BANNER -->
+        <header>
+            <div>
+                <span>Conectemos</span>
+                <h1>Contacto</h1>
+                <p>¿Tenés un proyecto, una propuesta laboral o ganas de conversar sobre diseño? Contame qué tenés en mente.</p>
+            </div>
+            <img src="img/contacto.png" alt="">
+        </header>
+
+        <section>
+            <div>
+                <header>
+                    <h2>Hablemos</h2>
+                    <p>Me interesa conversar sobre diseño de producto, oportunidades laborales y nuevas colaboraciones.</p>
+                </header>
+
+                <aside>
+                    <h3>Si tenés un proyecto</h3>
+                    <p>Contame qué problema querés resolver y en qué etapa está. Si ya tenés fechas, podés incluirlas.
+                    </p>
+                </aside>
+
+            </div>
+
+            <form action="/contacto" method="post" aria-labelledby="titulo-formulario">
+                <header>
+                    <h2 id="titulo-formulario">Escribime un mensaje</h2>
+                    <p>Los campos con asterisco (*) son obligatorios.</p>
+                </header>
+
+                <!-- Nombre y correo electrónico -->
+                <div>
+                    <div>
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+                    </div>
+                    <div>
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="nombre@ejemplo.com" autocomplete="email" required>
+                    </div>
+
+                </div>
+                <div>
+                    <label for="asunto">Asunto</label>
+                    <input type="text" id="asunto" name="asunto" placeholder="¿Sobre qué querés conversar?">
+                </div>
+
+                <!-- Mensaje -->
+                <div>
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Contame un poco sobre tu propuesta..." rows="6" required></textarea>
+                </div>
+
+                <!-- Botón de envío -->
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+            <p>Soy Tato</p>
+            <p>Product Designer</p>
+            <a href="https://github.com/tato-design" target="_blank"><img src="../img/icon-git.png" alt="GitHub"></a>
+            <a href="https://www.linkedin.com/in/tatianacampovillalba/" target="_blank"><img src="../img/icon-linkedin.png" alt="linkedin"></a>
+    </footer>
+</body>
+</html>
